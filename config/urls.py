@@ -1,13 +1,9 @@
 from django.contrib import admin
 from django.urls import path
-from django.http import HttpResponse
+from django.shortcuts import render
 
 def home(request):
-    return HttpResponse("""
-        <h1>MAGNUM TUTORIALS</h1>
-        <h2>Welcome to your JAMB Preparation Platform</h2>
-        <p>Learn. Practise. Succeed.</p>
-    """)
+    return render(request, "home.html")
 
 urlpatterns = [
     path('admin/', admin.site.urls),
