@@ -1,89 +1,127 @@
+{% load static %}
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Magnum Tutorials</title>
-    <style>
-        body {
-            margin: 0;
-            font-family: Arial, sans-serif;
-            background: #f4f7fc;
-            color: #172554;
-        }
 
-        header {
-            background: #102a56;
-            color: white;
-            padding: 25px;
-            text-align: center;
-        }
+    <title>Magnum Tutorials | JAMB Preparation</title>
 
-        .hero {
-            text-align: center;
-            padding: 65px 20px;
-        }
-
-        .hero h1 {
-            font-size: 35px;
-        }
-
-        .hero p {
-            font-size: 17px;
-        }
-
-        button {
-            background: #102a56;
-            color: white;
-            padding: 14px 25px;
-            border: none;
-            border-radius: 6px;
-            font-size: 16px;
-        }
-
-        .features {
-            padding: 25px;
-            text-align: center;
-        }
-
-        .card {
-            background: white;
-            padding: 22px;
-            margin: 15px auto;
-            max-width: 400px;
-            border-radius: 10px;
-        }
-    </style>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
 </head>
+
 <body>
 
 <header>
-    <h1>MAGNUM TUTORIALS</h1>
-    <p>Learn. Practise. Succeed.</p>
+    <div class="logo">MAGNUM TUTORIALS</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#cbt">CBT Practice</a>
+        <a href="#lectures">Lectures</a>
+        <a href="#about">About Us</a>
+    </nav>
+
+    <div class="auth-buttons">
+        <a href="/login/" class="login-btn">Login</a>
+        <a href="/register/" class="register-btn">Sign Up</a>
+    </div>
 </header>
 
-<section class="hero">
-    <h1>Your JAMB Success Starts Here</h1>
-    <p>Learn, practise and prepare for your examinations.</p>
-    <button>Get Started</button>
-</section>
+<main>
 
-<section class="features">
-    <div class="card">
-        <h2>CBT Practice</h2>
-        <p>Practise examination questions across your subjects.</p>
-    </div>
+<section class="hero" id="home">
+    <div class="hero-content">
+        <p class="welcome">WELCOME TO MAGNUM TUTORIALS</p>
 
-    <div class="card">
-        <h2>Lectures</h2>
-        <p>Access learning materials uploaded by lecturers.</p>
-    </div>
+        <h1>Your JAMB Success Starts Here.</h1>
 
-    <div class="card">
-        <h2>Study Materials</h2>
-        <p>Improve your knowledge with educational resources.</p>
+        <p>
+            Prepare smarter, practise confidently and improve
+            your performance with our JAMB learning platform.
+        </p>
+
+        <div class="hero-buttons">
+            <a href="/register/" class="primary-btn">Get Started</a>
+            <a href="#cbt" class="secondary-btn">Explore CBT</a>
+        </div>
     </div>
 </section>
+
+<section class="features" id="cbt">
+    <h2>Prepare for JAMB with Confidence</h2>
+
+    <p class="section-description">
+        Everything you need to improve your examination performance.
+    </p>
+
+    <div class="card-container">
+
+        <div class="card">
+            <h3>CBT Practice</h3>
+            <p>
+                Practise JAMB questions and test your knowledge
+                across your selected subjects.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Study Materials</h3>
+            <p>
+                Access educational materials and resources
+                uploaded by lecturers.
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Performance Tracking</h3>
+            <p>
+                Monitor your practice results and identify
+                areas where you need improvement.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<section class="lectures" id="lectures">
+    <h2>Learn from Experienced Lecturers</h2>
+
+    <p>
+        Explore courses, lecture notes and educational
+        resources uploaded by registered lecturers.
+    </p>
+
+    <a href="/register/" class="primary-btn">
+        Explore Lectures
+    </a>
+</section>
+
+<section class="about" id="about">
+    <h2>About Magnum Tutorials</h2>
+
+    <p>
+        Magnum Tutorials is an online JAMB preparation
+        platform designed to help students learn, practise
+        and prepare for their examinations.
+    </p>
+</section>
+
+<section class="call-to-action">
+    <h2>Start Preparing for Your Future Today.</h2>
+
+    <p>Your journey towards JAMB success begins with preparation.</p>
+
+    <a href="/register/" class="primary-btn">Create Your Account</a>
+</section>
+
+</main>
+
+<footer>
+    <h3>MAGNUM TUTORIALS</h3>
+    <p>Learn. Practise. Succeed.</p>
+    <p>&copy; 2026 Magnum Tutorials. All rights reserved.</p>
+</footer>
 
 </body>
-      </html>
+</html>
